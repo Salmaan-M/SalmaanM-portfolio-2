@@ -1,0 +1,48 @@
+.organization-section {
+  transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+}
+
+.organization-section:hover {
+  transform: translateY(-2px);
+}
+
+/* Reveal animations */
+.reveal-slide-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity var(--transition-slow) ease-out, transform var(--transition-slow) ease-out;
+}
+
+.reveal-slide-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Organization stats */
+.org-stats {
+  gap: var(--space-8);
+}
+
+.org-stats > div {
+  transition: all var(--transition-normal);
+}
+
+/* Button styles */
+.Button {
+  transition: all var(--transition-fast);
+}
+
+.Button:hover:not(.active) {
+  background: var(--bg-card-hover) !important;
+  border-color: var(--border-accent) !important;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .organization-section {
+    transition: none !important;
+  }
+  .org-stats > div {
+    transition: none !important;
+  }
+}
