@@ -14,7 +14,6 @@ for (let i = 1; i <= TOTAL_FRAMES; i++) {
 
 function Home() {
   const canvasRef = useRef(null);
-  const containerRef = useRef(null);
   const imagesRef = useRef([]);
   const [loadedCount, setLoadedCount] = useState(0);
   const currentFrameRef = useRef(0);
