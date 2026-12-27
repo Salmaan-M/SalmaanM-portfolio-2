@@ -8,6 +8,7 @@ import {
   AiOutlineFundProjectionScreen,
   AiOutlineUser,
   AiOutlineCode,
+  AiOutlineRead,
 } from "react-icons/ai";
 import { CgFileDocument } from "react-icons/cg";
 
@@ -105,6 +106,17 @@ function NavBar() {
             >
               <CgFileDocument style={{ marginBottom: "2px" }} />
               {!isMobile && "  Resume"}
+            </Nav.Link>
+          </Nav.Item>
+
+          <Nav.Item>
+            <Nav.Link
+              as={Link}
+              to="/blog"
+              onClick={() => updateExpanded(false)}
+            >
+              <AiOutlineRead style={{ marginBottom: "2px" }} />
+              {!isMobile && "  Blog"}
             </Nav.Link>
           </Nav.Item>
         </Nav>

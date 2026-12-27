@@ -13,10 +13,23 @@ function OpenSource() {
         <h1 className="project-heading">
           Open Source <strong className="purple">Contributions</strong>
         </h1>
-        <p style={{ color: "white" }}>
-          Pull requests I've submitted to open-source organizations, grouped by
-          project.
-        </p>
+        <section className="oss-overview" aria-label="Open-source contribution overview">
+          <p className="oss-overview-copy">
+            I love contributing to open source because it helps me learn new skills, collaborate
+            with people from around the world, and help build tools others rely on. Every
+            contribution is a chance to grow and meet new people.
+          </p>
+          <div className="oss-overview-stats">
+            <div className="oss-overview-stat">
+              <strong>20+</strong>
+              <span>PR contributions</span>
+            </div>
+            <div className="oss-overview-stat">
+              <strong>100+</strong>
+              <span>Reviews</span>
+            </div>
+          </div>
+        </section>
 
         {organizations.map((org) => (
           <OrgContributions key={org.name} {...org} />

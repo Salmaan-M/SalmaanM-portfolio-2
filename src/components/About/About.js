@@ -4,43 +4,23 @@ import Particle from "../Particle";
 import Github from "./Github";
 import Techstack from "./Techstack";
 import Aboutcard from "./AboutCard";
-import laptopImg from "../../Assets/about.png";
+import aboutImage from "../../Assets/About me.png";
 import Toolstack from "./Toolstack";
-import myImg from "../../Assets/avatar.svg";
-import Tilt from "react-parallax-tilt";
 
 function About() {
   return (
     <Container fluid className="about-section">
-      <Row className="d-flex justify-content-center align-items-center">
-        <Col md={4} className="myAvtar d-flex justify-content-center">
-          <Tilt>
-            <img src={myImg} className="img-fluid" alt="avatar" />
-          </Tilt>
-        </Col>
-      </Row>
       <Particle />
       <Container>
-        <Row style={{ justifyContent: "center", padding: "10px" }}>
-          <Col
-            md={7}
-            style={{
-              justifyContent: "center",
-              paddingTop: "30px",
-              paddingBottom: "50px",
-            }}
-          >
-            <h1 style={{ fontSize: "2.1em", paddingBottom: "20px" }}>
-              Know Who <strong className="purple">I'M</strong>
+        <Row className="about-page-intro align-items-center">
+          <Col md={7} className="about-page-copy">
+            <h1 className="about-page-heading">
+              About <strong className="purple">Me</strong>
             </h1>
             <Aboutcard />
           </Col>
-          <Col
-            md={5}
-            style={{ paddingTop: "120px", paddingBottom: "50px" }}
-            className="about-img"
-          >
-            <img src={laptopImg} alt="about" className="img-fluid" />
+          <Col md={5} className="about-page-visual">
+            <img src={aboutImage} alt="About Salmaan M" className="img-fluid" />
           </Col>
         </Row>
         <h1 className="project-heading">
